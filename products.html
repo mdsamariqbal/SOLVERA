@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Solvéra Jewelry</title>
+    <meta name="description" content="Explore the full collection of Solvéra Jewelry. Rings, Necklaces, Bracelets, and Earrings crafted to perfection.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <nav>
+                <a href="index.html" class="logo">Solvéra</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="products.html" class="active">Collections</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="#" class="cart-link" id="cart-btn">My Cart (<span id="cart-count">0</span>)</a>
+                </div>
+                <button class="hamburger" id="hamburger-btn">&#9776;</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <div class="container">
+                <h1 class="page-title reveal">Our Collections</h1>
+                <p class="section-subtitle reveal" style="transition-delay: 0.1s">Discover the perfect piece for any occasion.</p>
+            </div>
+        </div>
+
+        <section class="py-5" style="background-color: var(--color-light);">
+            <div class="container reveal">
+                
+                <!-- Mock Filter Bar -->
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; border-bottom: 1px solid var(--color-border); padding-bottom: 1rem;" class="filter-bar-container">
+                    <div style="display: flex; gap: 1rem;" id="filter-buttons">
+                        <span style="font-weight: 500;">Filter:</span>
+                        <a href="#" class="filter-btn active-filter" data-filter="all">All</a>
+                        <a href="#" class="filter-btn" data-filter="ring">Rings</a>
+                        <a href="#" class="filter-btn" data-filter="earring">Earrings</a>
+                        <a href="#" class="filter-btn" data-filter="necklace">Necklaces</a>
+                        <a href="#" class="filter-btn" data-filter="bracelet">Bracelets</a>
+                    </div>
+                    <div>
+                        <select id="sort-select" style="padding: 8px; border: 1px solid var(--color-border); font-family: var(--font-body); background: transparent;">
+                            <option value="featured">Sort by: Featured</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="ring" data-price="2450">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/ring.png" alt="Solvéra Diamond Ring" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Lumina Diamond Ring</h3>
+                            <p class="product-price">$2,450</p>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="earring" data-price="1890">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/earrings.png" alt="Solvéra Drop Earrings" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Celestial Drop Earrings</h3>
+                            <p class="product-price">$1,890</p>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="bracelet" data-price="3100">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/bracelet.png" alt="Solvéra Tennis Bracelet" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Eternity Tennis Bracelet</h3>
+                            <p class="product-price">$3,100</p>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card" data-category="necklace" data-price="1200">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/hero_banner.png" alt="Solvéra Necklace" class="product-image" style="object-position: center; object-fit: cover;">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Aura Gold Pendant</h3>
+                            <p class="product-price">$1,200</p>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card" data-category="necklace" data-price="1450">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/pendant.png" alt="Solvéra Sapphire Pendant" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Sapphire Echo Pendant</h3>
+                            <p class="product-price">$1,450</p>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-card" data-category="bracelet" data-price="2800">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/bangle.png" alt="Solvéra Rose Gold Bangle" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Rose Gold Harmony Bangle</h3>
+                            <p class="product-price">$2,800</p>
+                        </div>
+                    </div>
+                    <!-- Product 7 -->
+                    <div class="product-card" data-category="earring" data-price="1600">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/studs.png" alt="Solvéra Diamond Studs" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Timeless Diamond Studs</h3>
+                            <p class="product-price">$1,600</p>
+                        </div>
+                    </div>
+                    <!-- Product 8 -->
+                    <div class="product-card" data-category="ring" data-price="4200">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/emerald_ring.png" alt="Solvéra Emerald Ring" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Emerald Halo Ring</h3>
+                            <p class="product-price">$4,200</p>
+                        </div>
+                    </div>
+                    <!-- Product 9 -->
+                    <div class="product-card" data-category="necklace" data-price="950">
+                        <div class="product-image-wrap">
+                            <img src="assets/images/pearl_necklace.png" alt="Solvéra Pearl Necklace" class="product-image">
+                            <div class="product-actions">
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Classic Pearl Necklace</h3>
+                            <p class="product-price">$950</p>
+                        </div>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-brand">Solvéra</h3>
+                    <p class="footer-desc">Crafting moments of brilliance since 1995. Explore our world of fine jewelry.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Rings</a></li>
+                        <li><a href="products.html">Necklaces</a></li>
+                        <li><a href="products.html">Bracelets</a></li>
+                        <li><a href="products.html">Earrings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="#">Craftsmanship</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Join Our Newsletter</h4>
+                    <p class="footer-desc">Receive exclusive access to new collections and events.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Solvéra Jewelry. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
